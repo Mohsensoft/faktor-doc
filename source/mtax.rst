@@ -30,7 +30,7 @@
 
 .. |mtax| raw:: html
 
-    <a href="https://mtax.mohsensoft.com" target="_blank">https://mtax.mohsensoft.com</a>
+    <a href="https://mohsensoft.com/mtax" target="_blank">https://mohsensoft.com/mtax</a>
 
 .. _setting:
 
@@ -61,7 +61,7 @@
 
 .. |gen_csr| raw:: html
 
-    <a href="https://mtax.mohsensoft.com/CreateCSR" target="_blank">https://mtax.mohsensoft.com/CreateCSR</a>
+    <a href="https://mohsensoft.com/mtax/createcsr" target="_blank">https://mohsensoft.com/mtax/CreateCSR</a>
 
 
 .. |membership_normalUniqueID| raw:: html
@@ -198,7 +198,7 @@
 * شماره فاکتور طبق قوانین سامانه میبایست یک مقدار عددی و به ترتیب باشد، این شماره برای هر شناسه حافظه مالیاتی مستقل میباشد
 * طبق قوانین ارسال صورتحساب مهلت مشخص دارد و ارسال صورتحساب های قدیمی تر از آن با خطا مواجه خواهد بود.
 * برای دریافت **شناسه کالا/خدمات** میتوانید از دو لینک زیر استفاده نمایید:
-  https://mtax.mohsensoft.com/Stuffid
+  https://mohsensoft.com/mtax/stuffid
   
   https://stuffid.tax.gov.ir
 
